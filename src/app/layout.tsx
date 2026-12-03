@@ -5,7 +5,6 @@ import { sora } from '@/styles/fonts';
 import { loadSiteCapture } from '@/lib/site/load-site.server';
 import { ContentProvider } from '@/components/content/ContentProvider';
 import { LiveFooter } from '@/components/content/LiveFooter';
-import { FloatingWhatsApp } from '@/components/content/FloatingWhatsApp';
 import { runtimeConfig } from '@/lib/site/runtime-config.server';
 import { SkipLink } from '@/components/accessibility/SkipLink';
 import { SiteIcon } from '@/components/layout/SiteIcon';
@@ -50,7 +49,6 @@ export default async function RootLayout({
         >
           {children}
           <LiveFooter />
-          <FloatingWhatsApp />
         </ContentProvider>
       </body>
     </html>
